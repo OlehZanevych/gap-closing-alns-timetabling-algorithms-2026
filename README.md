@@ -247,4 +247,4 @@ Experiment 0); a seed reproduces a run's random choices exactly for a given numb
 
 ## Licence
 
-MIT (see `LICENSE`). The ITC-2007 instances are third-party data and are not covered by it.
+MIT (see [LICENSE](LICENSE)). The ITC-2007 instances are third-party data and are not covered by it.
