@@ -1,0 +1,80 @@
+data: 56 generated files checked, 21 ITC-2007 files checked, 0 problems
+kernel self-test (planted feasibility, format round trip, evaluator against validator):
+planted schedules feasible ......... ok
+instance files round-trip .......... ok
+evaluators agree term by term ...... ok
+winfix proposals within move ....... ok (21436 proposals, 0 outside, identity case ok)
+
+self-test passed
+the propositions of the article:
+  PASS  I_3: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_3: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_3: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_6: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_6: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_6: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_10: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_10: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_10: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_4: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  I_16: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  I_64: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  Proposition 5: Delta f - w delta = beta delta (delta - 1/2), exact for delta in {0, 1/2}
+  PASS  Proposition 3 on fpmi-3: 150 day-closure victim sets, every own class removed, no clash on day d (208 of 300 buckets with an idle period)
+  PASS  Proposition 4 on fpmi-3: 150 two-day victim sets, no clash on either day (a), e never blocks a transfer (b)
+  PASS  Proposition 3 on multi4-11: 150 day-closure victim sets, every own class removed, no clash on day d (206 of 300 buckets with an idle period)
+  PASS  Proposition 4 on multi4-11: 150 two-day victim sets, no clash on either day (a), e never blocks a transfer (b)
+the configurations of the experiments:
+  PASS  50 configurations read every parameter and switch on exactly their components
+  PASS  GC-ALNS under a candidate budget is deterministic (same seed, same schedule)
+selftest: all checks passed
+Mann-Whitney, exact (no ties) against enumeration:
+  PASS  200 random samples, n, m <= 6: largest difference 0.00e+00
+  PASS  complete separation 5/5: p = 2/252
+Mann-Whitney with ties against the permutation distribution (exact up to 40 values):
+  PASS  12 tied samples, n = m = 8: largest difference 0.00e+00
+  PASS  50 values: the continuity-corrected normal approximation (p = 1.0000)
+van Elteren:
+  PASS  one stratum: equals the rank-sum score (z = -1.7146)
+  PASS  three strata, x below y throughout: z = -3.273, p = 0.0011, exact 0.0005
+  PASS  identical samples: z = 0, p = 1
+effect size, adjustment, exact 2x2, ranks:
+  PASS  Vargha-Delaney A on hand-computable samples
+  PASS  Holm: [0.01, 0.04, 0.03] -> [0.03, 0.06, 0.06]
+  PASS  Holm keeps the order of its input and is monotone
+  PASS  Fisher exact: (1, 9 / 11, 3) = 0.0027595
+  PASS  Fisher exact: tea tasting (3, 1 / 1, 3) = 34/70
+  PASS  midranks with a tie
+  PASS  mean ranks over two reversed blocks
+  PASS  lower median of keys
+chi-squared survival function against tabulated critical values (alpha = 0.05):
+  PASS  df 1, 2, 3, 5, 10, 30: largest difference 1.13e-08
+Friedman against its closed form without ties:
+  PASS  9 blocks of 4: statistic 3.9333
+ratios and resampling:
+  PASS  geometric-mean ratio on hand-computable samples
+  PASS  bootstrap interval is deterministic and covers the estimate
+check_stats: all checks passed
+30 jobs, 0 done, 30 to run, 2 at a time
+finished 30 jobs in 111 s, 0 failed
+ALNS* = c02 (mean rank 1.70): decay=0.9,lnsMax=12,kopt=1,lnsMin=3,order=0,polish=0,rescue=1,rescueRuin=0,saFinal=0.00003,saT0=0.0001
+112 jobs, 0 done, 112 to run, 2 at a time
+finished 112 jobs in 636 s, 0 failed
+140 jobs, 0 done, 140 to run, 2 at a time
+finished 140 jobs in 519 s, 0 failed
+144 jobs, 0 done, 144 to run, 2 at a time
+finished 144 jobs in 313 s, 0 failed
+30 jobs, 0 done, 30 to run, 2 at a time
+finished 30 jobs in 3 s, 0 failed
+24 jobs, 0 done, 24 to run, 2 at a time
+finished 24 jobs in 641 s, 0 failed
+84 jobs, 0 done, 84 to run, 2 at a time
+finished 84 jobs in 500 s, 0 failed
+42 jobs, 0 done, 42 to run, 2 at a time
+finished 42 jobs in 249 s, 0 failed
+
+records written to results-quick/runs/; compare them with the published ones:
+  python3 scripts/compare_results.py results results-quick
+and build the tables from them with: python3 scripts/analyse.py --results results-quick --out <dir>
+
+Experiment 4: 30 runs compared exactly, 0 differences; other experiments: 303 cells, 225 flagged

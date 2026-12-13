@@ -1,0 +1,13 @@
+{
+  "_source": "Anonymised snapshot of the LNU timetabling database (lnu_timetable), timetable of the Faculty of Applied Mathematics and Informatics (ФПМіІ), computed with SQL queries over timetable entries; see code/README.md, section Calibration.",
+  "entries": 1381,
+  "parity": {"weekly": 0.834, "alternate": 0.166},
+  "groups_per_entry": {"1": 0.67, "2-3": 0.17, "4+": 0.16},
+  "types": {"lab": 628, "lecture": 385, "practical": 204},
+  "lecturers_per_entry": {"1": 823, "2": 421},
+  "bell_usage": [183, 242, 217, 220, 185, 176, 108, 50],
+  "academic_groups": 78,
+  "lecturers": 188,
+  "rooms_used": 63,
+  "buildings_used": 9
+}

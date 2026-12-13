@@ -1,0 +1,29 @@
+kernel self-test (planted feasibility, format round trip, evaluator against validator):
+planted schedules feasible ......... ok
+instance files round-trip .......... ok
+evaluators agree term by term ...... ok
+winfix proposals within move ....... ok (21436 proposals, 0 outside, identity case ok)
+
+self-test passed
+the propositions of the article:
+  PASS  I_3: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_3: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_3: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_6: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_6: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_6: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_10: the feasible complete schedules are exactly sigma_0..sigma_m
+  PASS  I_10: f(sigma_h) = f_1 > 0 for h < m, f(sigma_m) = 0 (f_1 = 20)
+  PASS  I_10: from sigma_h only c_{h+1} (down) and c_h (up) move without a clash
+  PASS  I_4: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  I_16: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  I_64: one applied block shift closes the window from sigma_0 (50 of 50 seeds; 1.76 draws on average)
+  PASS  Proposition 5: Delta f - w delta = beta delta (delta - 1/2), exact for delta in {0, 1/2}
+  PASS  Proposition 3 on fpmi-3: 150 day-closure victim sets, every own class removed, no clash on day d (208 of 300 buckets with an idle period)
+  PASS  Proposition 4 on fpmi-3: 150 two-day victim sets, no clash on either day (a), e never blocks a transfer (b)
+  PASS  Proposition 3 on multi4-11: 150 day-closure victim sets, every own class removed, no clash on day d (206 of 300 buckets with an idle period)
+  PASS  Proposition 4 on multi4-11: 150 two-day victim sets, no clash on either day (a), e never blocks a transfer (b)
+the configurations of the experiments:
+  PASS  50 configurations read every parameter and switch on exactly their components
+  PASS  GC-ALNS under a candidate budget is deterministic (same seed, same schedule)
+selftest: all checks passed

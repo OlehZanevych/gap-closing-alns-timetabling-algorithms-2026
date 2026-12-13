@@ -1,0 +1,24 @@
+alns-star	decay=0.98,lnsMax=20,kopt=1,lnsMin=3,order=4,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.001,saT0=0.0001
+config	c19
+# mean rank over 15 cells (5 instances x 3 seeds) within each arm
+# config	plain	gc	parameters
+c00	9.267	8.200	decay=0.95,lnsMax=16,lnsSqrt=0.55,kopt=1,lnsMin=3,order=2,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.00003,saT0=0.0003
+c01	12.767	15.833	decay=0.9,lnsMax=20,kopt=1,lnsMin=6,order=0,polish=0,rescue=0,rescueRuin=0,saFinal=0.001,saT0=0.001
+c02	7.133	9.967	decay=0.9,lnsMax=12,kopt=1,lnsMin=3,order=0,polish=0,rescue=1,rescueRuin=0,saFinal=0.00003,saT0=0.0001
+c03	11.767	9.667	decay=0.98,lnsMax=8,kopt=1,lnsMin=4,order=2,polish=1,rescue=1,rescueRuin=0.05,saFinal=0.0001,saT0=0.0001
+c04	11.300	10.533	decay=0.95,lnsMax=12,kopt=1,lnsMin=4,order=2,polish=1,rescue=1,rescueRuin=0,saFinal=0.0003,saT0=0.0003
+c05	15.133	15.800	decay=0.98,lnsMax=16,lnsSqrt=0.8,kopt=1,lnsMin=6,order=0,polish=1,rescue=1,rescueRuin=0,saFinal=0.0001,saT0=0.001
+c06	6.767	9.900	decay=0.98,lnsMax=16,kopt=0,lnsMin=4,order=0,polish=0,rescue=1,rescueRuin=0,saFinal=0.00003,saT0=0.0001
+c07	14.967	16.333	decay=0.95,lnsMax=12,kopt=1,lnsMin=4,order=2,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.001,saT0=0.001
+c08	8.600	8.167	decay=0.95,lnsMax=16,kopt=0,lnsMin=3,order=4,polish=1,rescue=1,rescueRuin=0.05,saFinal=0.001,saT0=0.0003
+c09	8.667	7.800	decay=0.98,lnsMax=12,kopt=0,lnsMin=6,order=2,polish=0,rescue=1,rescueRuin=0,saFinal=0.0001,saT0=0.0001
+c10	10.433	7.433	decay=0.98,lnsMax=16,lnsSqrt=0.8,kopt=1,lnsMin=6,order=2,polish=1,rescue=1,rescueRuin=0,saFinal=0.0003,saT0=0.0003
+c11	13.600	14.300	decay=0.95,lnsMax=20,kopt=0,lnsMin=3,order=2,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.0003,saT0=0.001
+c12	13.300	13.200	decay=0.95,lnsMax=16,lnsSqrt=0.4,kopt=0,lnsMin=6,order=4,polish=1,rescue=1,rescueRuin=0.05,saFinal=0.0001,saT0=0.001
+c13	8.167	10.300	decay=0.98,lnsMax=16,lnsSqrt=0.55,kopt=0,lnsMin=6,order=2,polish=0,rescue=1,rescueRuin=0,saFinal=0.001,saT0=0.0003
+c14	11.133	9.833	decay=0.95,lnsMax=16,lnsSqrt=0.8,kopt=0,lnsMin=4,order=0,polish=1,rescue=1,rescueRuin=0.05,saFinal=0.0003,saT0=0.0003
+c15	8.000	7.433	decay=0.98,lnsMax=16,kopt=1,lnsMin=3,order=4,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.001,saT0=0.0001
+c16	14.133	12.200	decay=0.95,lnsMax=16,lnsSqrt=0.8,kopt=0,lnsMin=3,order=2,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.00003,saT0=0.001
+c17	9.033	8.700	decay=0.95,lnsMax=16,lnsSqrt=0.55,kopt=0,lnsMin=3,order=0,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.00003,saT0=0.0003
+c18	10.100	7.600	decay=0.98,lnsMax=16,lnsSqrt=0.55,kopt=1,lnsMin=3,order=2,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.0003,saT0=0.0003
+c19	5.733	6.800	decay=0.98,lnsMax=20,kopt=1,lnsMin=3,order=4,polish=0,rescue=1,rescueRuin=0.05,saFinal=0.001,saT0=0.0001
